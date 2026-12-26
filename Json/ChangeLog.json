@@ -1,1 +1,22 @@
+{
+  "updatedAt": "2026-12-25",
+  "releases": [
+    {
+      "version": "1.0",
+      "date": "2026-12-25",
+      "notes": [
+        "Material 3 Expressive 依存の解決とビルド安定化",
+        "CircularProgressIndicator.Wavy の波打ち表示に対応",
+        "設定画面のチップ一覧と SwipetoRefresh / バー表示トグルを追加"
+      ]
+    },
+    {
+      "version": "0.9",
+      "date": "2026-12-20",
+      "notes": [
+        "エッジ・トゥ・エッジ表示と WebView ラッパーの初期実装"
+      ]
+    }
+  ]
+}
 
